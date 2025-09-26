@@ -1,0 +1,24 @@
+{
+  "name": "data-binding-tutorial",
+  "private": true,
+  "version": "1.0.0",
+  "author": "SAP SE",
+  "description": "UI5 Demo App - Data Binding Tutorial",
+  "main": "webapp/index.html",
+  "devDependencies": {
+    "@sap-ux/eslint-plugin-fiori-tools": "^0.4.0",
+    "@sap/ux-ui5-tooling": "1",
+    "@sapui5/types": "~1.140.0",
+    "@typescript-eslint/eslint-plugin": "^7.1.1",
+    "@typescript-eslint/parser": "^7.1.1",
+    "@ui5/cli": "^4.0.16",
+    "typescript": "^5.9.2",
+    "ui5-middleware-livereload": "^3.1.4",
+    "ui5-middleware-serveframework": "^3.6.3",
+    "ui5-tooling-transpile": "^3.9.2"
+  },
+  "scripts": {
+    "start": "ui5 serve -o index.html",
+    "build": "ui5 build"
+  }
+}
